@@ -771,6 +771,12 @@ footer li a {
   font-size: 1.35rem;
 }
 
+/* Privacy: geen lijn onder de koppen, zoals in een gewoon artikel (de tekst staat in .artikel-tekst) */
+.privacy-tekst h2 {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 /* Lijst met klanken: letter links, uitleg rechts */
 .klanken {
   margin: 0;
