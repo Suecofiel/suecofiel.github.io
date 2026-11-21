@@ -18,7 +18,8 @@ const extraPaginas = [
   { titel: "Agenda", rubriek: "Agenda", tekst: "agenda evenementen Nederland lezing film concert tentoonstelling viering kerstmarkt lucia", url: "agenda" },
   { titel: "Actualiteiten", rubriek: "Rubriek", tekst: "alle artikelen actualiteiten nieuws duiding achtergrond", url: "actualiteiten" },
   { titel: "Cultuur & Tradities", rubriek: "Rubriek", tekst: "alle artikelen cultuur tradities gewoontes taal literatuur muziek kunst levensstijl", url: "cultuur" },
-  { titel: "Samenleving", rubriek: "Rubriek", tekst: "alle artikelen samenleving verzorgingsstaat onderwijs werk geschiedenis", url: "samenleving" }
+  { titel: "Samenleving", rubriek: "Rubriek", tekst: "alle artikelen samenleving verzorgingsstaat onderwijs werk geschiedenis", url: "samenleving" },
+  { titel: "Privacy", rubriek: "Over", tekst: "privacy cookies statistieken ip-adres github wisselkoers frankfurter gegevens bezoekers", url: "privacy" }
 ];
 
 // Artikelen uit artikelen.js (nieuwste eerst)
