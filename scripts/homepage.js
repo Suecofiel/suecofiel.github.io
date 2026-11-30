@@ -2,8 +2,8 @@
    AGENDA OP DE HOMEPAGE
    Toont links de eerstvolgende Zweedse feestdag (uit
    feestdagen.js) en rechts de eerstvolgende 3 evenementen
-   (uit agenda.js). Afgelopen feestdagen en evenementen worden
-   overgeslagen, met dezelfde regels als op de agendapagina.
+   (uit agenda.js), waarvan hooguit één dat al loopt. Afgelopen
+   feestdagen en evenementen worden overgeslagen, met dezelfde regels als op de agendapagina.
    Hier hoef je niets aan te passen: de gegevens staan in
    feestdagen.js en agenda.js.
    ============================================================ */
@@ -20,8 +20,16 @@
       .sort(function (a, b) { return a.datum.localeCompare(b.datum); })[0] || null;
   }
 
-  // Eerstvolgende 3 evenementen
-  const evenementenLijst = (typeof evenementen !== "undefined" ? komendeEvenementen() : []).slice(0, 3);
+  // Eerstvolgende 3 evenementen, waarvan hooguit één dat al loopt (anders
+  // vullen tentoonstellingen en filmprogramma's alle plekken). Lopen er
+  // meer, dan komt het evenement dat het eerst eindigt op de homepage.
+  const komend = typeof evenementen !== "undefined" ? komendeEvenementen() : [];
+  const lopend = komend
+    .filter(function (e) { return loopt(e); })
+    .sort(function (a, b) { return laatsteDatum(a).localeCompare(laatsteDatum(b)); })[0];
+  const evenementenLijst = komend
+    .filter(function (e) { return !loopt(e) || e === lopend; })
+    .slice(0, 3);
 
   if (!feestdag && evenementenLijst.length === 0) {
     vak.closest("section").hidden = true;

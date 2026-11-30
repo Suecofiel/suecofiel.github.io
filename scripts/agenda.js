@@ -38,11 +38,17 @@ const evenementen = [
     link: "https://denhaag.com/nl/node/14387" },
 
   { datum: "2026-12-10", einddatum: "",
-    datums: ["2026-12-10", "2026-12-13", "2026-12-20"],
+    datums: ["2026-12-10", "2026-12-11", "2026-12-13", "2026-12-20"],
     titel: "Persona van Ingmar Bergman",
     soort: "Film", plaats: "Delft, Filmhuis Lumen",
     beschrijving: "Onderdeel van de filmreeks Focus on Ingmar Bergman. De film wordt in het Zweeds en Engels gesproken; er zijn Nederlandse ondertitels.",
     link: "https://filmhuis-lumen.nl/films/persona-focus-on-ingmar-bergman/" },
+
+  { datum: "2026-12-10", einddatum: "2027-02-17",
+    titel: "Winter Light – de films van Ingmar Bergman",
+    soort: "Film", plaats: "Amsterdam, Eye Filmmuseum",
+    beschrijving: "Programma met films, gesprekken en evenementen rond Ingmar Bergman, waaronder zes digitaal gerestaureerde klassiekers zoals Persona en Het zevende zegel.",
+    link: "https://www.eyefilm.nl/programma/winter-light/1728024" },
 
   { datum: "2026-12-11", einddatum: "",
     titel: "Lucia met de Young Professionals",
@@ -62,11 +68,17 @@ const evenementen = [
     beschrijving: "Concert met traditionele Zweedse Lucialiederen rond het lichtfeest.",
     link: "https://denhaag.com/nl/agenda/swedish-festivity-choir-lucia-concert" },
 
-  { datum: "2026-12-14", einddatum: "",
-    titel: "Luciaconcert van Svenska Högtidskören in Amsterdam",
-    soort: "Concert", plaats: "Amsterdam, Obrechtkerk",
-    beschrijving: "Concert van het Zweedse koor Svenska Högtidskören rond Lucia, het Zweedse lichtfeest op 13 december.",
-    link: "https://www.facebook.com/events/obrechtkerk/lucia-concert-2026-amsterdam/1478054214236407/" },
+  { datum: "2026-12-12", einddatum: "",
+    titel: "Sankta Lucia – zing mee",
+    soort: "Viering", plaats: "Zeist, De Klinker en Oosterkerk",
+    beschrijving: "Zangproject voor iedereen die wil meezingen: na de repetitie volgen een kaarslichtprocessie en een uitvoering in de Oosterkerk, waar ook publiek welkom is.",
+    link: "https://kunstenhuis.stager.co/shop/default/events/111705661" },
+
+  { datum: "2026-12-14", einddatum: "2027-01-26",
+    titel: "Een winter met Bergman",
+    soort: "Film", plaats: "Haarlem, Schuur",
+    beschrijving: "Zes films van Ingmar Bergman, waaronder Persona en Fanny och Alexander, op losse speeldagen. Sommige voorstellingen hebben een inleiding.",
+    link: "https://www.schuur.nl/ingmar-bergman" },
 
   { datum: "2026-12-20", einddatum: "",
     titel: "Fanny och Alexander van Ingmar Bergman",
@@ -95,8 +107,8 @@ const evenementen = [
   { datum: "2027-01-28", einddatum: "2027-02-07",
     titel: "International Film Festival Rotterdam (IFFR)",
     soort: "Film", plaats: "Rotterdam",
-    beschrijving: "Op IFFR draaien regelmatig Zweedse films. Op de website van het festival staan al Zweedse titels voor 2027; je kunt filteren op Zweeds als gesproken taal.",
-    link: "https://iffr.com/nl/iffr_film_spoken_language/zweeds" }
+    beschrijving: "Op IFFR draaien regelmatig Zweedse films. Controleer op de website welke er in 2027 te zien zijn.",
+    link: "https://iffr.com/nl" }
 
 ];
 
