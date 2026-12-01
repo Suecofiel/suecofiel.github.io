@@ -80,18 +80,6 @@ const evenementen = [
     beschrijving: "Zes films van Ingmar Bergman, waaronder Persona en Fanny och Alexander, op losse speeldagen. Sommige voorstellingen hebben een inleiding.",
     link: "https://www.schuur.nl/ingmar-bergman" },
 
-  { datum: "2026-12-20", einddatum: "",
-    titel: "Fanny och Alexander van Ingmar Bergman",
-    soort: "Film", plaats: "Delft, Filmhuis Lumen",
-    beschrijving: "Onderdeel van de filmreeks Focus on Ingmar Bergman.",
-    link: "https://filmhuis-lumen.nl/films/fanny-and-alexander-english-subs/" },
-
-  { datum: "2026-12-31", einddatum: "",
-    titel: "Het zevende zegel van Ingmar Bergman",
-    soort: "Film", plaats: "Bergen, Filmtheater Cinebergen",
-    beschrijving: "Het zevende zegel (Det sjunde inseglet) is te zien in een digitale restauratie, vanaf 31 december. De film is Zweeds gesproken en Nederlands ondertiteld.",
-    link: "https://www.cinebergen.nl/film/the-seventh-seal-digitale-restauratie/" },
-
   { datum: "2026-06-26", einddatum: "2027-01-24",
     titel: "Marit Törnqvist – Verborgen verhalen",
     soort: "Tentoonstelling", plaats: "Dordrecht, Nationaal Onderwijsmuseum",
