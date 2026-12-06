@@ -35,7 +35,7 @@ const evenementen = [
     titel: "Aansteken van de Zweedse kerstboom",
     soort: "Viering", plaats: "Den Haag, Lange Voorhout",
     beschrijving: "Traditionele ceremonie waarbij de lichtjes in de Zweedse kerstboom worden ontstoken, met een Luciakoor.",
-    link: "https://denhaag.com/nl/node/14387" },
+    link: "https://www.swedenabroad.se/en/embassies/netherlands-the-hague/current/news/annual-lighting-of-the-swedish-christmas-tree-2026/" },
 
   { datum: "2026-12-10", einddatum: "",
     datums: ["2026-12-10", "2026-12-11", "2026-12-13", "2026-12-20"],
