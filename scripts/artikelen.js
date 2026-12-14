@@ -38,6 +38,10 @@
    ============================================================ */
 const artikelen = [
 
+  { titel: "Nobelavond: een diner waar Zweden voor gaat zitten", rubriek: "Cultuur & Tradities", onderwerp: "Tradities", labels: ["Achtergrond"], datum: "2026-12-14",
+    inleiding: "Op 10 december staat Stockholm in het teken van de Nobelprijzen. Het banket in het stadhuis is alleen voor genodigden, maar daarbuiten wordt volop meegeleefd.",
+    afbeelding: "afbeeldingen/nobelbanket-servies-nordiska-museet.jpg", url: "nobelavond" },
+
   { titel: "Het Scandinavisch model: wat Nederland van Zweden kan leren", rubriek: "Samenleving", onderwerp: "Politiek", labels: ["Uitgelegd", "Zweden & Nederland"], datum: "2026-11-17",
     inleiding: "In Zweden hoeft een premier geen meerderheid achter zich te hebben, alleen geen meerderheid tegen zich. Zo regeert Zweden zonder meerderheid, en zo schuurt het ook daar.",
     afbeelding: "afbeeldingen/riksdag-plenaire-zaal.jpg", url: "regeren-zonder-meerderheid", uitgelicht: true },
